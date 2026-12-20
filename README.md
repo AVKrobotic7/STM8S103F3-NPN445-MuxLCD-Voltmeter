@@ -18,7 +18,6 @@ At startup, the firmware runs a segment self-test scrolling phrase (**`LESHA2026
 | :---: | :---: | :---: |
 | ![NPN445 LCD](docs/NPN445_1.jpg) | ![Wiring Diagram](docs/STM8S_digit3_2.jpg) | ![STM8S103F3P6 MCU](docs/ms1.jpg) |
 
-*(Note: If `docs/ms1` has a `.jpg` or `.png` extension in your repository, ensure the filename matches `docs/ms1.jpg`.)*
 
 ### Assembled Prototype & Live Voltmeter Operation
 
