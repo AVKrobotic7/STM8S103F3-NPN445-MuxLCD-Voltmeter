@@ -26,6 +26,9 @@ At startup, the firmware runs a segment self-test scrolling phrase (**`LESHA2026
 | :---: | :---: | :---: | :---: |
 | ![Board Photo](docs/board1.jpg) | ![Display Screen 1](docs/screen1.jpg) | ![Display Screen 2](docs/screen2.jpg) | ![Display Screen 3](docs/screen3.jpg) |
 
+| Screen |
+| :---: |
+| ![Screen](docs/docs/screen4.jpg) |
 ---
 
 ## 🔌 Hardware Architecture & Pinout
