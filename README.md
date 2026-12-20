@@ -115,6 +115,17 @@ Unlike LED displays, liquid crystal panels like the **NPN445** (`11.5 × 10.3 mm
 
 ---
 
+## ➕ Hardware Expansion: Dual NPN445 Display Mode (6-Digit Readout)
+
+An optional 6-digit firmware variant (`firmware/dual_display/main_dual_lcd.c`) drives **two NPN445 3-digit glass panels side-by-side** (`1/8` effective time-division multiplex across 16 steps) using only **14 GPIO pins**:
+
+* **Shared Segment Bus (`SEG1..SEG6`):** Pins `1..6` of Display #2 are wired in parallel with Display #1 (`PD3, PA3, PD2, PD4, PD6, PC7`).
+* **Dedicated Backplanes (`COM5..COM8`):** Display #2 common pins `10, 9, 8, 7` connect to **`PB5, PB4, PA2, PA1`**.
+* **Hardware Note for `PB4` & `PB5`:** Because `PB4` and `PB5` on the `STM8S103F3P6` are true open-drain pins without internal upper P-MOS transistors, add external **`4.7 kΩ` pull-up resistors** from `PB4` and `PB5` to `+3.3 V` so they drive `VCC` cleanly during even multiplex steps.
+* **Dual Readout:** Left display shows calibrated voltage (`0.00 V – 3.40 V`), while the right display shows the percentage scale (`000% – 100%`).
+
+---
+
 ## 👨‍💻 Author & Platform
 
 * **Author:** AVKrobotics 
