@@ -21,11 +21,11 @@ At startup, the firmware runs a segment self-test scrolling phrase (**`LESHA2026
 
 ### Assembled Prototype & Live Voltmeter Operation
 
-| Prototype Board (`board1.jpg`) | Startup Banner (`screen1.jpg`) | Voltage Readout 1 (`screen2.jpg`) | Voltage Readout 2 (`screen3.jpg`) |
+| Prototype Board (`board1.jpg`) | Startup Banner 1 (`screen1.jpg`) | Startup Banner 2 (`screen2.jpg`) | Voltage Readout 2 (`screen3.jpg`) |
 | :---: | :---: | :---: | :---: |
 | ![Board Photo](docs/board1.jpg) | ![Display Screen 1](docs/screen1.jpg) | ![Display Screen 2](docs/screen2.jpg) | ![Display Screen 3](docs/screen3.jpg) |
 
-| Screen |
+|  Voltage Readout 2 |
 | :---: |
 | ![Screen](docs/screen4.jpg) |
 ---
